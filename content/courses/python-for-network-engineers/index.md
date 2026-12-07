@@ -2,6 +2,7 @@
 title: "Python for Network Engineers"
 date: 2026-11-17
 description: "Go from zero to a working Python script that connects to network devices."
+weight: 1
 level: Novice
 duration: "1 day"
 language: "Dutch or English"

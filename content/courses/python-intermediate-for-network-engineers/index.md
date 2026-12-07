@@ -2,6 +2,7 @@
 title: "Python Intermediate for Network Engineers"
 date: 2026-12-07
 description: "From scripts that work to maintainable Python tooling that talks to your whole network."
+weight: 35
 level: Intermediate
 duration: "2 days"
 language: "Dutch or English"

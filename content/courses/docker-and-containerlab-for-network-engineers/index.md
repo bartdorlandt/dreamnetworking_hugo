@@ -2,6 +2,7 @@
 title: "Docker and Containerlab for Network Engineers"
 date: 2026-12-07
 description: "Run containers with confidence and build your own virtual network lab on your laptop."
+weight: 10
 level: Novice
 duration: "1 day"
 language: "Dutch or English"

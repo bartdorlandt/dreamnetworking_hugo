@@ -2,6 +2,7 @@
 title: "Git and CI/CD for Network Engineers"
 date: 2026-12-07
 description: "Keep your configs and scripts in git, and let a pipeline catch the mistakes before they reach the network."
+weight: 5
 level: Novice
 duration: "1 day"
 language: "Dutch or English"

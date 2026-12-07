@@ -2,6 +2,7 @@
 title: "Network Validation and Testing without Equipment"
 date: 2026-12-07
 description: "Prove a network change is safe before it touches the network, using pytest, Batfish, SuzieQ and simulated devices."
+weight: 36
 level: Intermediate
 duration: "1 day"
 language: "Dutch or English"

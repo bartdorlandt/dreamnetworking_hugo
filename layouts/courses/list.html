@@ -43,7 +43,7 @@
             <tr><th>Course</th><th>Level</th><th>Duration</th></tr>
           </thead>
           <tbody>
-            {{ range .Pages.ByTitle }}
+            {{ range .Pages.ByWeight }}
             <tr>
               <td><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.description }}<div class="small text-muted">{{ . }}</div>{{ end }}</td>
               <td>{{ .Params.level }}</td>
