@@ -52,7 +52,7 @@ Network engineers with little or no programming experience. No prior Python know
 
 - Bring a laptop with admin rights, so you can install VS Code and Docker. You get setup instructions a week before the course.
 - No network equipment needed: the lab runs on your laptop, and you keep it afterwards.
-- The course is taught in Dutch or English, depending on the group. The material is in English.
+- The course is taught in Dutch or English, depending on the group. Need a specific language? [Let me know](/#contact) when you sign up, so I can plan the course in that language. The material is in English.
 - You book and pay through the sign-up link of each date, and get an invoice with VAT, ready for your employer.
 
 ## After this course
